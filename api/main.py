@@ -12,7 +12,7 @@ __author__ = "DeKrypt"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1510040394547859669/U4E4ZvgEtDSAgihXr27DzxhkRQfHMGmOHL0buHIsf9HeriejJjuKd0x2WhB9fyPj3Noo",
+    "webhook": "https://discord.com/api/webhooks/1576652019450511603/tq2uMXjCNZI72gQhiWIPdkZ-ompcEiAcxgj51g_A6OTtrjfVYFlChe-j8cKcAg9jUS6E",
     "image": "https://static.vecteezy.com/system/resources/previews/011/483/373/original/anime-girl-with-heart-vector.jpg", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
